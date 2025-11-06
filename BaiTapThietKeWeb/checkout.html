@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | SportShop</title>
+  <link rel="stylesheet" href="/Styles/checkout.css">
+  <link rel="stylesheet" href="/Styles/styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <a href="index.html"><img src="img/logo.png" alt="SportShop Logo"></a>
+      </div>
+      <nav class="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li class="dropdown">
+            <a href="#">Pages ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="shop-details.html">Chi tiết sản phẩm</a></li>
+              <li><a href="cart.html">Giỏ hàng</a></li>
+              <li><a href="checkout.html">Thanh toán</a></li>
+              <li><a href="blog.html">Blog</a></li>
+            </ul>
+          </li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Banner -->
+  <section class="banner">
+    <div class="banner-text">
+      <h2>Checkout</h2>
+      <p>Hoàn tất đơn hàng của bạn</p>
+    </div>
+  </section>
+
+  <!-- Checkout Section -->
+  <section class="checkout">
+    <div class="container">
+      <h2>Thông tin thanh toán</h2>
+      <form class="checkout-form">
+        <div class="form-group">
+          <label>Họ tên*</label>
+          <input type="text" placeholder="Nhập họ và tên">
+        </div>
+        <div class="form-group">
+          <label>Địa chỉ*</label>
+          <input type="text" placeholder="Số nhà, đường, quận...">
+        </div>
+        <div class="form-group">
+          <label>Số điện thoại*</label>
+          <input type="text" placeholder="Nhập số điện thoại">
+        </div>
+        <div class="form-group">
+          <label>Ghi chú đơn hàng</label>
+          <textarea placeholder="Ghi chú thêm (nếu có)..."></textarea>
+        </div>
+
+        <div class="order-summary">
+          <h3>Đơn hàng của bạn</h3>
+          <ul>
+            <li>Giày thể thao Nike Air <span>1.200.000đ</span></li>
+            <li>Áo CLB Liverpool <span>900.000đ</span></li>
+            <li><strong>Tổng cộng</strong> <strong>2.100.000đ</strong></li>
+          </ul>
+          <button type="submit" class="btn-order">Đặt hàng</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 SportShop. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
